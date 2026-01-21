@@ -198,3 +198,4 @@ We thank the Department of Computer Science and Engineering for providing guidan
 - Snyder et al., *X-Vectors: Robust DNN Embeddings for Speaker Recognition*
 "# speaker-verification-deep-learning" 
 "# speaker-verification-deep-learning" 
+"# speaker-verification-deep-learning" 
